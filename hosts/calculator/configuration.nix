@@ -30,6 +30,8 @@
     enable32Bit = true;       # Enable 32-bit libraries for Steam
   };
 
+  services.udev.packages = [ pkgs.picotool pkgs.probe-rs-tools ];
+
   # Enable the AMDGPU driver
   services.xserver.videoDrivers = [ "amdgpu" ];
 

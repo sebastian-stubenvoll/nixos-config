@@ -52,9 +52,9 @@ in
       completion-group-bg   = onedark.bg;
       completion-group-fg   = onedark.magenta;
 
-      recolor               = true;
-      recolor-lightcolor    = onedark.bg;
-      recolor-darkcolor     = onedark.fg;
+      # recolor               = true;
+      # recolor-lightcolor    = onedark.bg;
+      # recolor-darkcolor     = onedark.fg;
 
       index-bg              = onedark.bg;
       index-fg              = onedark.fg;

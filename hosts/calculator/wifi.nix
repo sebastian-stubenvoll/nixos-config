@@ -8,9 +8,10 @@
   # avahi (printers.nix) already handles mDNS
   services.resolved.settings.Resolve.MulticastDNS = false;
 
+  networking.wireless.iwd.enable = false;
   networking.networkmanager = {
     enable = true;
-    wifi.backend = "iwd";
+    wifi.backend = "wpa_supplicant";
     dns = "systemd-resolved";
 
     # Internal USB Ethernet to the T2 chip (same MAC on every T2 Mac). Not a

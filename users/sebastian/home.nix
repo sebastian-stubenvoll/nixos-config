@@ -18,12 +18,14 @@
     
     signal-desktop
     thunderbird
+    sieve-editor-gui
     firefox
     vlc
 
     steam
     discord
     mumble
+    qobuz-player
     
     shotwell
     rapidraw
