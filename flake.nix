@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs25.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs25.url = "github:nixos/nixpkgs/nixos-26.11";
     claude-code.url = "github:sadjow/claude-code-nix";
     nixos-hardware = {
       type = "github";
@@ -11,12 +11,6 @@
       repo = "nixos-hardware";
     };
 
-    nixpkgs-kernel.url = "github:nixos/nixpkgs/2fcb964de67fcf60b43471c55d5d99e61a9ccb5a";
-    nixos-hardware-kernel = {
-      url = "github:NixOS/nixos-hardware/3e7edd9afe17e45521300e041c65de3015f4a302";
-      flake = false;
-    };
-    
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
